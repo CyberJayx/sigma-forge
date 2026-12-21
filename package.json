@@ -1,0 +1,16 @@
+{
+  "name": "sigma-forge",
+  "version": "0.1.0",
+  "description": "Turn a detection intent into a validated Sigma rule with MITRE ATT&CK mapping and breadth checks.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Cyberjay",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node examples/demo.mjs"
+  }
+}
